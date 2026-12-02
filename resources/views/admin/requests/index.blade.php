@@ -53,7 +53,7 @@
           <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme">
             <div class="app-brand demo"style="margin-top: 20px; margin-bottom:20px">
               <a href="{{ route('dashboard') }}" class="app-brand-link" >
-                <img src="../../../taafe/assets/images/taafelogo.svg" alt="logo" width="200px" height="50px" >
+                <img src="../../../taafe/assets/images/Taafelogo.svg" alt="logo" width="200px" height="50px" >
               </a>
   
               <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto d-block d-xl-none">
