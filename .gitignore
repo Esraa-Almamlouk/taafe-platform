@@ -10,3 +10,7 @@ public/hot
 storage/*.key
 # Ignore Visual Studio Code stuff
 .vscode/
+public/.env
+public/error_log
+.phpunit.result.cache
+.DS_Store
